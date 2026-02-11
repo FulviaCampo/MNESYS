@@ -23,18 +23,18 @@ suppressPackageStartupMessages({
 
 # Config
 train_mat_paths <- c(
-  "/link/to/your/workspace/UNIBA1_Volume.mat",
-  "/link/to/your/workspace/UNIBA1_2B.mat",
-  "/link/to/your/workspace/UNIBA1_Faces_Neut.mat"
+  "/link/to/your/workspace/Cohort1_Volume.mat",
+  "/link/to/your/workspace/Cohort1_2B.mat",
+  "/link/to/your/workspace/Cohort1_Degree.mat"
 )
 test_mat_paths <- c(
-  "/link/to/your/workspace/UNIBA2_Volume.mat",
-  "/link/to/your/workspace/UNIBA2_2B.mat",
-  "/link/to/your/workspace/UNIBA2_Faces_Neut.mat"
+  "/link/to/your/workspace/Cohort3_Volume.mat",
+  "/link/to/your/workspace/Cohort3_2B.mat",
+  "/link/to/your/workspace/Cohort3_Degree.mat"
 )
 
 # Tags MUST follow the same order as the paths above
-block_tags <- c("Volume", "2Back", "FacesNeut")
+block_tags <- c("Volume", "2B", "Degree")
 stopifnot(length(train_mat_paths) == 3,
           length(test_mat_paths)  == 3,
           length(block_tags)      == 3)

@@ -1,4 +1,4 @@
-# MNESYS
+# scz-bd-multimodal-classification
 # Cross-diagnostic neurobiological signatures of psychosis and mood disorders identified via multimodal Machine Learning
 
 This repository contains a suite of **R scripts** designed for the analysis of multimodal neuroimaging and cognitive data in psychiatric disorders (Schizophrenia [SCZ] and Bipolar Disorder [BD]). 

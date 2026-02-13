@@ -5,8 +5,6 @@ This repository contains a suite of **R scripts** designed for the analysis of m
 
 The pipeline covers Unimodal Classification (SVM/RF), Multimodal Integration (Meta-Classifier), Generalizability testing via Leave-One-Site-Out (LOSO) Cross-Validation, and Transdiagnostic Risk Scoring.
 
-**Author:** Fulvia Campo
-
 ---
 
 ## 📋 Table of Contents
